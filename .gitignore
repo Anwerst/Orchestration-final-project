@@ -1,0 +1,14 @@
+# Compiled Maven build outputs
+target/
+
+# OpenIDE / IntelliJ IDEA project files
+.idea/
+.aiforopenide/
+*.iml
+
+# Log files
+*.log
+
+# OS-generated files
+Thumbs.db
+.DS_Store
